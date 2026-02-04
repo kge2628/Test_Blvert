@@ -32,16 +32,24 @@ body {
     background-color: var(--background-color);
     color: var(--text-color);
     display: flex;
+    flex-direction: column; /* Add this line */
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     margin: 0;
+    padding: 2rem 0; /* Add some padding for better spacing */
 }
 
 #game-container {
     width: 90%;
     max-width: 800px;
     text-align: center;
+}
+
+#disqus_thread {
+    width: 90%;
+    max-width: 800px;
+    margin-top: 2rem;
 }
 
 h1 {
