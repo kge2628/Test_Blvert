@@ -1,14 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ideal Type World Cup</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div id="game-container">
+        <h1>Ideal Type World Cup</h1>
+        <div id="round-info">
+            <h2 id="round-title"></h2>
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+        <main id="match-container">
+            <div class="competitor" id="competitor-1">
+                <img src="https://via.placeholder.com/400" alt="Competitor 1">
+                <p>Competitor 1</p>
+            </div>
+            <div class="vs">VS</div>
+            <div class="competitor" id="competitor-2">
+                <img src="https://via.placeholder.com/400" alt="Competitor 2">
+                <p>Competitor 2</p>
+            </div>
+        </main>
+        <div id="winner-container" class="hidden">
+            <h2>The Winner!</h2>
+            <div id="winner">
+                <img src="https://via.placeholder.com/400" alt="Winner">
+                <p>Winner's Name</p>
+            </div>
+            <button id="play-again">Play Again</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
 </body>
 </html>
